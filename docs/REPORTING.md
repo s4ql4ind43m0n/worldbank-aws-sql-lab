@@ -14,7 +14,7 @@ A paginated report on `WorldBankDW`, published to Power BI Report Server on the 
 |---|---|---|
 | Database Engine, SSIS, SSAS, SSRS, SSMS 22 | Yes | Yes |
 | Power BI Report Server, Report Builder | Yes | No |
-| Power BI Desktop (Report Server edition, September 2026) | Installer downloaded and signature verified | No |
+| Power BI Desktop (Report Server edition, September 2026) | Installed, opens | No |
 | Visual Studio with BI projects | No | No |
 
-No Analysis Services model has been built.
+No Analysis Services model and no Power BI dashboard have been built. To start a dashboard: Power BI Desktop > SQL Server > server `localhost`, database `WorldBankDW`.
