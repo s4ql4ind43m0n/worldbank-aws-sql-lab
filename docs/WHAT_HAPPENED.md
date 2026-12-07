@@ -11,6 +11,7 @@
 8. Windows Firewall rule for 1433 added.
 9. Python 3.13.17, `requests` and `pyodbc` installed.
 10. World Bank data loaded, then reloaded to confirm no duplicates.
+11. `etl_user` created and its permissions checked by impersonation.
 
 The scripts here are tidied versions of the commands typed during the session. The wrappers in `scripts/` and `sql/03_validate.sql` have not been run as files.
 
@@ -22,13 +23,13 @@ The scripts here are tidied versions of the commands typed during the session. T
 | `m7i-flex.xlarge` not offered on the free plan | Used `m7i-flex.large` |
 | Key file for `sql-server-key` not found | Reset the password through Session Manager |
 | `ssm-user` could not log in to SQL Server | Used remote desktop as Administrator |
+| Typing did not reach the console password prompt | Used a `Get-Credential` pop-up box |
 
 ## Differences from the plan
 - SQL Server 2025 and Windows Server 2025, where the plan named 2022.
 - 8 GB of memory instead of the planned 16 GB.
 
 ## Open items
-- Create `etl_user` (runbook step 15).
 - Test connectivity from the SSIS server (step 19) and complete the SSIS work.
 - Consider removing the port 80 rule if nothing uses it.
 - Consider a narrower IAM role than the broad default one.

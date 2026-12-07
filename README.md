@@ -22,7 +22,7 @@ flowchart LR
 | AWS networking and SQL Server instance | Saqlain | Done |
 | Source database and data ingestion | Saqlain | Done |
 | Warehouse tables | Saqlain | Done (empty) |
-| `etl_user` login | Saqlain | **Pending** |
+| `etl_user` login | Saqlain | Done |
 | SSIS packages, SSISDB deployment, execution | Muhammad Ali | Not started here |
 
 ## Results
@@ -33,6 +33,8 @@ flowchart LR
 | Indicator values, 2000-2025 | 11,070 (5,428 GDP + 5,642 population) |
 | Row count after a second load | 11,070, no duplicates |
 | SQL Server authentication | Windows and SQL logins |
+| `etl_user` rights (checked by impersonation) | Reads source; reads, inserts, deletes in warehouse; no source insert, no `ALTER`, not sysadmin |
+| Password sign-in as `etl_user` | **Not tested** |
 | Connection from the SSIS server | **Not tested** |
 
 ## Contents
