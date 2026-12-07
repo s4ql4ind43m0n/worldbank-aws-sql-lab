@@ -17,4 +17,21 @@ A paginated report on `WorldBankDW`, published to Power BI Report Server on the 
 | Power BI Desktop (Report Server edition, September 2026) | Installed, opens | No |
 | Visual Studio with BI projects | No | No |
 
-No Analysis Services model and no Power BI dashboard have been built. To start a dashboard: Power BI Desktop > SQL Server > server `localhost`, database `WorldBankDW`.
+No Analysis Services model has been built.
+
+## Power BI dashboard
+Saved on the SQL server as `C:\worldbank\WorldBankDashboard.pbix` (not in this repository, not published to Report Server).
+
+- Source: `localhost`, database `WorldBankDW`, Import mode, Windows authentication. The connection is unencrypted, accepted only because client and server are the same machine.
+- Visuals: GDP (US$ bn) by year, population (million) by year, country slicer. With no country selected the charts show totals across all countries. GDP totals can understate years where some countries have no value.
+
+Source query:
+```sql
+SELECT c.country_name AS Country, c.region AS Region, CAST(f.data_year AS varchar(4)) AS [Year],
+       MAX(CASE WHEN f.unit='US$ bn' THEN f.value_scaled END) AS [GDP US$ bn],
+       MAX(CASE WHEN f.unit='million people' THEN f.value_scaled END) AS [Population million]
+FROM dw.fact_indicator f JOIN dw.dim_country c ON c.iso3=f.iso3
+GROUP BY c.country_name, c.region, f.data_year
+```
+
+![Dashboard filtered to one country](evidence/powerbi-dashboard.png)
