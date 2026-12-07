@@ -21,8 +21,17 @@ function Invoke-Db($conn, $sql, $params = @{}) {
 $master = Open-Db master
 if ((Invoke-Db $master "SELECT DB_ID('SSISDB') AS id").Rows[0].id -is [DBNull]) {
     [void](Invoke-Db $master "EXEC sp_configure 'clr enabled', 1; RECONFIGURE;")
-    [void][Reflection.Assembly]::LoadWithPartialName('Microsoft.SqlServer.Management.IntegrationServices')
-    $is = New-Object Microsoft.SqlServer.Management.IntegrationServices.IntegrationServices $master
+    # The catalog library needs support files from SSMS and Integration Services.
+    $ssms = 'C:\Program Files\Microsoft SQL Server Management Studio 22\Release'
+    $dts = 'C:\Program Files\Microsoft SQL Server\170\DTS\Binn'
+    Add-Type 'using System;using System.IO;using System.Reflection; public static class Res{public static void On(string d){AppDomain.CurrentDomain.AssemblyResolve+=(s,e)=>{var f=Directory.GetFiles(d,new AssemblyName(e.Name).Name+".dll",SearchOption.AllDirectories); return f.Length>0?Assembly.LoadFrom(f[0]):null;};}}'
+    [Res]::On($ssms); [Res]::On($dts)
+    $env:PATH += ";$ssms\Common7\IDE"
+    [void][Reflection.Assembly]::LoadFrom("$dts\Microsoft.SqlServer.Management.IntegrationServicesEnum.dll")
+    [void][Reflection.Assembly]::LoadFrom((Get-ChildItem C:\Windows\Microsoft.NET\assembly\GAC_MSIL\Microsoft.SqlServer.Management.IntegrationServices\*\*.dll).FullName)
+    [void][Reflection.Assembly]::LoadFrom("$ssms\Common7\IDE\Microsoft.Data.SqlClient.dll")
+    $mc = New-Object Microsoft.Data.SqlClient.SqlConnection "Server=$Instance;Database=master;Integrated Security=True;TrustServerCertificate=True"
+    $is = New-Object Microsoft.SqlServer.Management.IntegrationServices.IntegrationServices $mc
     (New-Object Microsoft.SqlServer.Management.IntegrationServices.Catalog($is, 'SSISDB', $Catalog.GetNetworkCredential().Password)).Create()
     'SSISDB catalog created'
 }
@@ -30,7 +39,7 @@ if ((Invoke-Db $master "SELECT DB_ID('SSISDB') AS id").Rows[0].id -is [DBNull]) 
 $names = 'Microsoft.SqlServer.ManagedDTS', 'Microsoft.SqlServer.DTSPipelineWrap', 'Microsoft.SqlServer.DTSRuntimeWrap'
 $refs = foreach ($n in $names) {
     Get-ChildItem C:\Windows\Microsoft.NET\assembly -Recurse -Filter "$n.dll" |
-        Where-Object FullName -like '*v4.0_17.*' | Select-Object -First 1 -ExpandProperty FullName
+        Where-Object { $_.FullName -like '*v4.0_17.*' -and $_.FullName -notlike '*GAC_32*' } | Select-Object -First 1 -ExpandProperty FullName
 }
 $refs | ForEach-Object { [void][Reflection.Assembly]::LoadFrom($_) }
 if (-not ('Etl' -as [type])) { Add-Type -TypeDefinition (Get-Content "$here\PackageBuilder.cs" -Raw) -ReferencedAssemblies $refs }

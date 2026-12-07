@@ -12,8 +12,8 @@ flowchart LR
     end
     SSIS[SSIS EC2]
   end
-  SRC -. planned: extract over 1433 .-> SSIS
-  SSIS -. planned: transform and load .-> DW
+  SRC -->|extract over 1433| SSIS
+  SSIS -->|transform and load| DW
 ```
 
 ## Responsibilities
@@ -23,7 +23,7 @@ flowchart LR
 | Source database and data ingestion | Saqlain | Done |
 | Warehouse tables | Saqlain | Done (empty) |
 | `etl_user` login | Saqlain | Done |
-| SSIS packages, SSISDB deployment, execution | Muhammad Ali | Not started here |
+| SSIS package, SSISDB deployment, execution | Muhammad Ali's part, performed by Saqlain | Done |
 
 ## Results
 | Check | Result |
@@ -34,15 +34,17 @@ flowchart LR
 | Row count after a second load | 11,070, no duplicates |
 | SQL Server authentication | Windows and SQL logins |
 | `etl_user` rights (checked by impersonation) | Reads source; reads, inserts, deletes in warehouse; no source insert, no `ALTER`, not sysadmin |
-| Password sign-in as `etl_user` | **Not tested** |
-| Connection from the SSIS server | **Not tested** |
+| Password sign-in as `etl_user` from the SSIS server | Works |
+| Connection from the SSIS server on 1433 | Works |
+| SSIS runs (twice) | Succeeded: 217 countries, 6,811 facts each time |
 
 ## Contents
 - [Runbook](docs/RUNBOOK.md): reperform the lab from step 1.
 - [Configuration](docs/CONFIGURATION.md): AWS and SQL settings, data model.
 - [What happened](docs/WHAT_HAPPENED.md): changes, problems and workarounds.
 - [Connection strings](docs/CONNECTION_STRINGS.md).
-- `ssis/`: ETL package builder and run script (**not yet run successfully**).
+- [SSIS ETL](docs/SSIS.md): design, results and evidence.
+- `ssis/`: ETL package builder and run script.
 - `sql/`, `scripts/`, `src/`: everything that is run on the server.
 
 No passwords, keys, account identifiers or public addresses are stored in this repository.

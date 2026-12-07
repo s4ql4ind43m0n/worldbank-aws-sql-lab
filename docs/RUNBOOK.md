@@ -68,10 +68,26 @@ sqlcmd -S localhost -E -C -W -i sql\03_validate.sql
 ```
 Compare with the results in the README. World Bank revises data, so later counts can differ. Run step 17 again: counts must not double.
 
-## Part E. Handover (not yet performed)
+## Part E. SSIS (on the SSIS server, as Administrator)
 
-**19.** Start the SSIS server and test: `Test-NetConnection <SQL private IP> -Port 1433`, then sign in as `etl_user`.
+SQL Server with Integration Services and SSMS 22 must already be installed **(prior)**.
 
-**20.** SSIS owner builds the package (Conditional Split, Lookup, Derived Column), deploys to SSISDB and runs it.
+**19. Test connectivity.**
+```powershell
+Test-NetConnection <SQL private IP> -Port 1433
+```
 
-**21. Stop both instances** when finished. Stopped instances still incur storage and Elastic IP charges.
+**20. Copy `ssis/` to `C:\ssis`.** If you paste or type through remote desktop, compare file hashes afterwards.
+
+**21. Create the catalog, build, deploy, run and validate.**
+```powershell
+cd C:\ssis; Set-ExecutionPolicy -Scope Process Bypass -Force
+$cat = Get-Credential -UserName SSISDB -Message 'New SSISDB catalog password'
+$etl = Get-Credential -UserName etl_user -Message 'Existing etl_user password'
+.\Run-Etl.ps1 -Catalog $cat -Etl $etl -SourceServer <SQL private IP>
+```
+Expect `status 7`. Run the last line again to show it is repeatable.
+
+If sign-in fails, reset the password on the SQL server with `ALTER LOGIN etl_user WITH PASSWORD = ...`.
+
+**22. Stop both instances** when finished. Stopped instances still incur storage and Elastic IP charges.

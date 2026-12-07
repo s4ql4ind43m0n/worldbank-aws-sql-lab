@@ -29,7 +29,7 @@ DRIVER={ODBC Driver 18 for SQL Server};SERVER=localhost;DATABASE=WorldBank;Trust
 | String | Status |
 |---|---|
 | ODBC | Used for the load: 11,070 values written |
-| OLE DB (SSIS) | Written, **not yet run** |
-| ADO.NET | Written, **not yet run** |
+| OLE DB (SSIS) | Used by two successful package runs: 6,811 facts loaded |
+| ADO.NET | Used for the sign-in test and validation query |
 
 `TrustServerCertificate` accepts the server's self-signed certificate. That is acceptable for this lab, not for production.
