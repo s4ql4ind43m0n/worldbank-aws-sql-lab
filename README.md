@@ -1,0 +1,44 @@
+# World Bank data integration lab on AWS
+
+SQL Server on Amazon EC2 holding a World Bank source database and a warehouse, built to be loaded by SSIS from a second EC2 instance. Educational, non-production. Region: `ap-southeast-2` (Sydney).
+
+```mermaid
+flowchart LR
+  API[World Bank Open Data API] --> PY[Python loader]
+  subgraph VPC[Default VPC, one subnet]
+    subgraph SQL[SQL Server EC2]
+      PY --> SRC[(WorldBank)]
+      DW[(WorldBankDW)]
+    end
+    SSIS[SSIS EC2]
+  end
+  SRC -. planned: extract over 1433 .-> SSIS
+  SSIS -. planned: transform and load .-> DW
+```
+
+## Responsibilities
+| Part | Owner | Status |
+|---|---|---|
+| AWS networking and SQL Server instance | Saqlain | Done |
+| Source database and data ingestion | Saqlain | Done |
+| Warehouse tables | Saqlain | Done (empty) |
+| `etl_user` login | Saqlain | **Pending** |
+| SSIS packages, SSISDB deployment, execution | Muhammad Ali | Not started here |
+
+## Results
+| Check | Result |
+|---|---|
+| Countries (aggregates excluded) | 217 |
+| Indicators | 2 (`NY.GDP.MKTP.CD`, `SP.POP.TOTL`) |
+| Indicator values, 2000-2025 | 11,070 (5,428 GDP + 5,642 population) |
+| Row count after a second load | 11,070, no duplicates |
+| SQL Server authentication | Windows and SQL logins |
+| Connection from the SSIS server | **Not tested** |
+
+## Contents
+- [Runbook](docs/RUNBOOK.md): reperform the lab from step 1.
+- [Configuration](docs/CONFIGURATION.md): AWS and SQL settings, data model.
+- [What happened](docs/WHAT_HAPPENED.md): changes, problems and workarounds.
+- `sql/`, `scripts/`, `src/`: everything that is run on the server.
+
+No passwords, keys, account identifiers or public addresses are stored in this repository.
