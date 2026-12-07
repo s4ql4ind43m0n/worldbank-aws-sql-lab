@@ -41,6 +41,8 @@ flowchart LR
 - [Runbook](docs/RUNBOOK.md): reperform the lab from step 1.
 - [Configuration](docs/CONFIGURATION.md): AWS and SQL settings, data model.
 - [What happened](docs/WHAT_HAPPENED.md): changes, problems and workarounds.
+- [Connection strings](docs/CONNECTION_STRINGS.md).
+- `ssis/`: ETL package builder and run script (**not yet run successfully**).
 - `sql/`, `scripts/`, `src/`: everything that is run on the server.
 
 No passwords, keys, account identifiers or public addresses are stored in this repository.
