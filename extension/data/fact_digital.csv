@@ -1,0 +1,113 @@
+region,data_year,internet_users_pct,electricity_access_pct,is_simulated
+North America,2010,74.61,99.67,1
+North America,2011,76.72,99.7,1
+North America,2012,76.04,100,1
+North America,2013,78.22,100,1
+North America,2014,79.72,99.64,1
+North America,2015,80.44,99.83,1
+North America,2016,83.13,100,1
+North America,2017,83.68,100,1
+North America,2018,84.67,99.96,1
+North America,2019,86.78,100,1
+North America,2020,87.9,99.89,1
+North America,2021,88.35,100,1
+North America,2022,90.21,100,1
+North America,2023,90.3,100,1
+North America,2024,92.27,99.77,1
+North America,2025,96.06,99.6,1
+East Asia & Pacific,2010,35.92,95.02,1
+East Asia & Pacific,2011,37.9,95.72,1
+East Asia & Pacific,2012,43.3,95.05,1
+East Asia & Pacific,2013,43.25,96.2,1
+East Asia & Pacific,2014,46.3,96.16,1
+East Asia & Pacific,2015,50.63,96.81,1
+East Asia & Pacific,2016,53.18,96.95,1
+East Asia & Pacific,2017,55.52,97.63,1
+East Asia & Pacific,2018,58.7,97.66,1
+East Asia & Pacific,2019,61.59,97.91,1
+East Asia & Pacific,2020,64.83,98.15,1
+East Asia & Pacific,2021,66.89,98.76,1
+East Asia & Pacific,2022,72.21,98.91,1
+East Asia & Pacific,2023,74.43,99.41,1
+East Asia & Pacific,2024,77.53,99.57,1
+East Asia & Pacific,2025,79.71,100,1
+Europe & Central Asia,2010,58.07,99.21,1
+Europe & Central Asia,2011,60.02,98.96,1
+Europe & Central Asia,2012,61.99,99.68,1
+Europe & Central Asia,2013,65.24,99.64,1
+Europe & Central Asia,2014,66.93,99.62,1
+Europe & Central Asia,2015,66.98,99.23,1
+Europe & Central Asia,2016,69.03,99.27,1
+Europe & Central Asia,2017,72.63,99.65,1
+Europe & Central Asia,2018,74.57,99.76,1
+Europe & Central Asia,2019,77.04,100,1
+Europe & Central Asia,2020,77.35,99.72,1
+Europe & Central Asia,2021,79.47,99.34,1
+Europe & Central Asia,2022,82.68,100,1
+Europe & Central Asia,2023,83.99,99.74,1
+Europe & Central Asia,2024,87.09,99.22,1
+Europe & Central Asia,2025,88.18,99.99,1
+Latin America & Caribbean,2010,34.43,94.42,1
+Latin America & Caribbean,2011,38.77,94.22,1
+Latin America & Caribbean,2012,40.51,94.48,1
+Latin America & Caribbean,2013,42.89,94.51,1
+Latin America & Caribbean,2014,47.58,95.51,1
+Latin America & Caribbean,2015,49.8,95.17,1
+Latin America & Caribbean,2016,53.88,96.39,1
+Latin America & Caribbean,2017,54.79,95.83,1
+Latin America & Caribbean,2018,56.53,96.53,1
+Latin America & Caribbean,2019,59.29,96.69,1
+Latin America & Caribbean,2020,64.09,96.55,1
+Latin America & Caribbean,2021,67.81,97.77,1
+Latin America & Caribbean,2022,67.36,97.18,1
+Latin America & Caribbean,2023,71.12,97.59,1
+Latin America & Caribbean,2024,73.94,97.43,1
+Latin America & Caribbean,2025,76.77,99.04,1
+Middle East group,2010,26.88,90.92,1
+Middle East group,2011,29.61,91.54,1
+Middle East group,2012,33.97,92.28,1
+Middle East group,2013,37.51,91.94,1
+Middle East group,2014,40.95,92.25,1
+Middle East group,2015,42.16,92.84,1
+Middle East group,2016,46.43,93.15,1
+Middle East group,2017,50.08,93.3,1
+Middle East group,2018,53.22,94.32,1
+Middle East group,2019,54.79,94.67,1
+Middle East group,2020,58.76,94.27,1
+Middle East group,2021,64.53,94.9,1
+Middle East group,2022,66.57,95.45,1
+Middle East group,2023,66.62,95.59,1
+Middle East group,2024,70.87,95.5,1
+Middle East group,2025,72.73,96.28,1
+South Asia,2010,8.59,74.12,1
+South Asia,2011,10.69,75.26,1
+South Asia,2012,13.01,76.83,1
+South Asia,2013,15.97,78.44,1
+South Asia,2014,19.98,79.73,1
+South Asia,2015,22.77,81.27,1
+South Asia,2016,26.0,83.15,1
+South Asia,2017,29.18,84.64,1
+South Asia,2018,30.35,85.89,1
+South Asia,2019,35.28,87.69,1
+South Asia,2020,36.4,89.05,1
+South Asia,2021,42.21,90.45,1
+South Asia,2022,43.91,92.14,1
+South Asia,2023,47.25,93.7,1
+South Asia,2024,50.07,95.05,1
+South Asia,2025,52.22,96.45,1
+Sub-Saharan Africa,2010,8.25,32.94,1
+Sub-Saharan Africa,2011,8.93,34.15,1
+Sub-Saharan Africa,2012,11.99,35.34,1
+Sub-Saharan Africa,2013,14.21,36.62,1
+Sub-Saharan Africa,2014,14.34,38.26,1
+Sub-Saharan Africa,2015,17.63,39.59,1
+Sub-Saharan Africa,2016,20.66,40.68,1
+Sub-Saharan Africa,2017,22.14,41.83,1
+Sub-Saharan Africa,2018,25.06,43.59,1
+Sub-Saharan Africa,2019,26.44,44.76,1
+Sub-Saharan Africa,2020,27.21,45.9,1
+Sub-Saharan Africa,2021,30.6,47.29,1
+Sub-Saharan Africa,2022,32.32,48.19,1
+Sub-Saharan Africa,2023,34.48,49.69,1
+Sub-Saharan Africa,2024,35.32,51.15,1
+Sub-Saharan Africa,2025,36.64,52.71,1

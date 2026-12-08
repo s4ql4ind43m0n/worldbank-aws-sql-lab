@@ -21,6 +21,7 @@ GDP and population data from the **World Bank Open Data API** lands in a **SQL S
 - [Architecture](#architecture)
 - [Data model and measures](#data-model-and-measures)
 - [Verified results](#verified-results)
+- [Concept extension](#concept-extension-simulated-data)
 - [Reproduce it](#reproduce-it)
 - [Repository structure](#repository-structure)
 - [Design decisions](#design-decisions)
@@ -126,6 +127,12 @@ Fact grain: one row per country, indicator and year.
 
 ![Output of the second SSIS run showing success and matching row counts](docs/evidence/ssis-run.png)
 
+## Concept extension (simulated data)
+
+A design for three more fact tables (trade, health, digital access) with region and year dimensions. **Not built on the servers; the data is simulated.** [Full concept](docs/CONCEPT_EXTENSION.md).
+
+![Concept health dashboard drawn from simulated data](docs/concept/health.svg)
+
 ## Reproduce it
 
 You need an AWS account and two Windows EC2 instances with SQL Server. Follow the [runbook](docs/RUNBOOK.md) from step 1. EC2 instances cost money while running.
@@ -148,6 +155,7 @@ ssis/      package builder (C#) and run script
 report/    scripts that publish the paginated reports
 scripts/   server setup (network, Python, ETL login)
 docs/      guides, screenshots and graphics
+extension/ concept tables and data simulator (not deployed)
 ```
 
 ## Design decisions
