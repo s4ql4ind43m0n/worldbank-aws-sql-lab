@@ -1,5 +1,4 @@
--- CONCEPT ONLY: not run on any server. Extends WorldBankDW with more dimensions and facts.
--- The simulated CSVs in extension/data are at region and year grain.
+-- PLANNED: not run on any server. Starting point for docs/BUILD_SPEC.md.
 USE WorldBankDW;
 GO
 CREATE TABLE dw.dim_region (region_key INT IDENTITY PRIMARY KEY, region NVARCHAR(60) NOT NULL UNIQUE);

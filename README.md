@@ -21,7 +21,7 @@ GDP and population data from the **World Bank Open Data API** lands in a **SQL S
 - [Architecture](#architecture)
 - [Data model and measures](#data-model-and-measures)
 - [Verified results](#verified-results)
-- [Concept extension](#concept-extension-simulated-data)
+- [Business report](#business-report)
 - [Reproduce it](#reproduce-it)
 - [Repository structure](#repository-structure)
 - [Design decisions](#design-decisions)
@@ -127,11 +127,34 @@ Fact grain: one row per country, indicator and year.
 
 ![Output of the second SSIS run showing success and matching row counts](docs/evidence/ssis-run.png)
 
-## Concept extension (simulated data)
+## Business report
 
-A design for three more fact tables (trade, health, digital access) with region and year dimensions. **Not built on the servers; the data is simulated.** [Full concept](docs/CONCEPT_EXTENSION.md).
+A 17-page report on the world economy, Pakistan, trade, health and digital access, with commentary on every page: [download the PDF](docs/business-report/World_Economy_Report.pdf). It is built by [`business_report/build.py`](business_report/build.py) from World Bank API data; the trade, health and access figures are not yet in the warehouse ([build plan](docs/BUILD_SPEC.md)).
 
-![Concept health dashboard drawn from simulated data](docs/concept/health.svg)
+![Executive summary page](docs/business-report/page-02.png)
+
+<details>
+<summary><b>More pages</b></summary>
+
+<br>
+
+![Report page 4](docs/business-report/page-04.png)
+
+![Report page 5](docs/business-report/page-05.png)
+
+![Report page 7](docs/business-report/page-07.png)
+
+![Report page 8](docs/business-report/page-08.png)
+
+![Report page 9](docs/business-report/page-09.png)
+
+![Report page 14](docs/business-report/page-14.png)
+
+![Report page 15](docs/business-report/page-15.png)
+
+![Report page 16](docs/business-report/page-16.png)
+
+</details>
 
 ## Reproduce it
 
@@ -155,7 +178,8 @@ ssis/      package builder (C#) and run script
 report/    scripts that publish the paginated reports
 scripts/   server setup (network, Python, ETL login)
 docs/      guides, screenshots and graphics
-extension/ concept tables and data simulator (not deployed)
+business_report/  report builder and its data
+extension/ table definitions for the next phase (not deployed)
 ```
 
 ## Design decisions
@@ -178,6 +202,7 @@ extension/ concept tables and data simulator (not deployed)
 - [x] Source database and Python ingestion
 - [x] SSIS ETL into the warehouse
 - [x] Dashboard, DAX measures and case studies
+- [ ] Trade, health and digital facts in the warehouse ([build plan](docs/BUILD_SPEC.md))
 - [ ] Scheduled ETL and dashboard refresh
 - [ ] Encrypted disks, trusted certificates and backups
 - [ ] Analysis Services model

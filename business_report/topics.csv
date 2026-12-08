@@ -1,0 +1,640 @@
+measure,indicator,region,year,value
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2010,31.7005556521545
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2011,32.2676382747218
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2012,31.4862274452968
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2013,31.9664475029063
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2014,31.7834527133482
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2015,29.6953055484701
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2016,27.6474868673314
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2017,28.6539504590886
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2018,28.5805637566295
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2019,27.4246265950396
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2020,26.1236510339818
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2021,28.3523670890111
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2022,30.805786954412
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2023,29.6746080486877
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2024,31.1220356381199
+exports,NE.EXP.GNFS.ZS,East Asia & Pacific,2025,32.5369215045494
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2010,37.7039854267775
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2011,40.0410051867013
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2012,40.6114183367478
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2013,40.5461450653136
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2014,40.7936949814432
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2015,41.5826583168446
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2016,41.625690865277
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2017,43.1219909757342
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2018,44.5726257489482
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2019,44.5113712368816
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2020,41.9083038706281
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2021,45.3696939576092
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2022,49.7309357759041
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2023,46.3165919722184
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2024,44.7868134112805
+exports,NE.EXP.GNFS.ZS,Europe & Central Asia,2025,43.7131847710584
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2010,21.1797893467448
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2011,22.4763249849093
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2012,22.2339462567373
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2013,21.6045582644188
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2014,21.7336576713402
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2015,22.4652109909731
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2016,22.5908499201777
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2017,22.3781770377139
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2018,24.5304480078813
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2019,24.7322642652843
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2020,25.0008236246477
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2021,27.1752106973646
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2022,28.0788486355739
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2023,25.2018158524314
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2024,25.7658164426472
+exports,NE.EXP.GNFS.ZS,Latin America & Caribbean,2025,26.1462714281691
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2010,41.559413674739
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2011,44.6061875132486
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2012,45.354176582002
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2013,45.0471475897258
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2014,41.9654972425374
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2015,34.8878321193938
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2016,32.4760914618502
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2017,35.3206364624856
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2018,38.797670327705
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2019,36.8661402185697
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2020,31.6504037455395
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2021,36.1084824365792
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2022,42.0653200419234
+exports,NE.EXP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2023,41.1172763623396
+exports,NE.EXP.GNFS.ZS,North America,2010,13.9888445905301
+exports,NE.EXP.GNFS.ZS,North America,2011,15.34160612445
+exports,NE.EXP.GNFS.ZS,North America,2012,15.3459626921979
+exports,NE.EXP.GNFS.ZS,North America,2013,15.2205011315182
+exports,NE.EXP.GNFS.ZS,North America,2014,15.2155687440794
+exports,NE.EXP.GNFS.ZS,North America,2015,13.947371981991
+exports,NE.EXP.GNFS.ZS,North America,2016,13.3743603903154
+exports,NE.EXP.GNFS.ZS,North America,2017,13.6845176577742
+exports,NE.EXP.GNFS.ZS,North America,2018,13.8439342212928
+exports,NE.EXP.GNFS.ZS,North America,2019,13.3414465949147
+exports,NE.EXP.GNFS.ZS,North America,2020,11.5248315153878
+exports,NE.EXP.GNFS.ZS,North America,2021,12.4349764136617
+exports,NE.EXP.GNFS.ZS,North America,2022,13.3830608539001
+exports,NE.EXP.GNFS.ZS,North America,2023,12.6938592608069
+exports,NE.EXP.GNFS.ZS,North America,2024,12.532781914827
+exports,NE.EXP.GNFS.ZS,South Asia,2010,22.1117830162706
+exports,NE.EXP.GNFS.ZS,South Asia,2011,24.2627681495697
+exports,NE.EXP.GNFS.ZS,South Asia,2012,24.2426618764431
+exports,NE.EXP.GNFS.ZS,South Asia,2013,24.9375364385616
+exports,NE.EXP.GNFS.ZS,South Asia,2014,22.658441735499
+exports,NE.EXP.GNFS.ZS,South Asia,2015,19.6264627468981
+exports,NE.EXP.GNFS.ZS,South Asia,2016,18.6545468231954
+exports,NE.EXP.GNFS.ZS,South Asia,2017,18.2488558016143
+exports,NE.EXP.GNFS.ZS,South Asia,2018,19.1957804820562
+exports,NE.EXP.GNFS.ZS,South Asia,2019,18.1387691771773
+exports,NE.EXP.GNFS.ZS,South Asia,2020,17.542230456524
+exports,NE.EXP.GNFS.ZS,South Asia,2021,20.011492655258
+exports,NE.EXP.GNFS.ZS,South Asia,2022,22.5626099184579
+exports,NE.EXP.GNFS.ZS,South Asia,2023,21.2646158940211
+exports,NE.EXP.GNFS.ZS,South Asia,2024,20.7687457207034
+exports,NE.EXP.GNFS.ZS,South Asia,2025,21.0377211836739
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2010,27.3972650557822
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2011,29.2468138505997
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2012,27.4943845206997
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2013,25.5748925774093
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2014,24.0437642979756
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2015,21.4247121363613
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2016,21.8516601511555
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2017,23.5031539755267
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2018,24.4669321790451
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2019,20.7401046538348
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2020,19.2910170806493
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2021,22.9237559194339
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2022,24.4095221942346
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2023,24.893994247971
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2024,28.0149452901748
+exports,NE.EXP.GNFS.ZS,Sub-Saharan Africa,2025,27.8582494939805
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2010,28.7978713542798
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2011,30.4474231959893
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2012,30.0172164053953
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2013,30.5365522211268
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2014,30.1849489334044
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2015,26.8498254834945
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2016,25.0672605002273
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2017,26.2767726687363
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2018,27.1314338690346
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2019,25.904938819135
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2020,23.6747294715582
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2021,25.8822914443139
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2022,28.3472562815177
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2023,27.3922118788981
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2024,28.0622922494005
+imports,NE.IMP.GNFS.ZS,East Asia & Pacific,2025,28.4519492961992
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2010,35.7771622331781
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2011,37.8684947916607
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2012,37.6829668230086
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2013,37.4754414063206
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2014,37.5158669438876
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2015,38.0277551394271
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2016,38.3692427628218
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2017,39.8681962079951
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2018,41.0285414015008
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2019,41.3793909553092
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2020,39.0109515268425
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2021,41.4466362829685
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2022,46.5739981216982
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2023,43.3504254579673
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2024,41.3307223954633
+imports,NE.IMP.GNFS.ZS,Europe & Central Asia,2025,41.014377351747
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2010,20.9713508196525
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2011,22.367377366544
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2012,22.6742880867864
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2013,23.2886063281325
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2014,22.7339202961129
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2015,23.6333880896017
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2016,22.845556060854
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2017,22.5465382444257
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2018,25.2036154389645
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2019,25.0217595708612
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2020,24.4245888164455
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2021,28.1917937252176
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2022,29.9879733405979
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2023,25.5562519514196
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2024,25.8849383792054
+imports,NE.IMP.GNFS.ZS,Latin America & Caribbean,2025,26.4309130863694
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2010,33.0298891032929
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2011,31.3842215962008
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2012,32.8530461588829
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2013,33.7938531179185
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2014,34.8636084862491
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2015,35.7762443056309
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2016,33.4379665871511
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2017,33.9958697637893
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2018,33.7367141912115
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2019,34.3822097128801
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2020,33.4585523271072
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2021,32.3249129431675
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2022,33.8939831366269
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2023,36.7400268967758
+imports,NE.IMP.GNFS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2024,38.356162460325
+imports,NE.IMP.GNFS.ZS,North America,2010,17.3524694008655
+imports,NE.IMP.GNFS.ZS,North America,2011,18.7800987866701
+imports,NE.IMP.GNFS.ZS,North America,2012,18.5768532621051
+imports,NE.IMP.GNFS.ZS,North America,2013,17.9196423755971
+imports,NE.IMP.GNFS.ZS,North America,2014,17.9116958739022
+imports,NE.IMP.GNFS.ZS,North America,2015,16.7719729345468
+imports,NE.IMP.GNFS.ZS,North America,2016,16.0170724107387
+imports,NE.IMP.GNFS.ZS,North America,2017,16.4008422458411
+imports,NE.IMP.GNFS.ZS,North America,2018,16.6348912590973
+imports,NE.IMP.GNFS.ZS,North America,2019,15.9215269390217
+imports,NE.IMP.GNFS.ZS,North America,2020,14.3614891101522
+imports,NE.IMP.GNFS.ZS,North America,2021,15.7177011046286
+imports,NE.IMP.GNFS.ZS,North America,2022,16.6568116163068
+imports,NE.IMP.GNFS.ZS,North America,2023,15.2981053363927
+imports,NE.IMP.GNFS.ZS,North America,2024,15.3824696690314
+imports,NE.IMP.GNFS.ZS,South Asia,2010,27.0330341406271
+imports,NE.IMP.GNFS.ZS,South Asia,2011,31.2407989331273
+imports,NE.IMP.GNFS.ZS,South Asia,2012,31.3907898284868
+imports,NE.IMP.GNFS.ZS,South Asia,2013,28.6129566440965
+imports,NE.IMP.GNFS.ZS,South Asia,2014,26.3006109313898
+imports,NE.IMP.GNFS.ZS,South Asia,2015,22.7508562597119
+imports,NE.IMP.GNFS.ZS,South Asia,2016,20.9940038296642
+imports,NE.IMP.GNFS.ZS,South Asia,2017,21.8895811586709
+imports,NE.IMP.GNFS.ZS,South Asia,2018,23.7264093335115
+imports,NE.IMP.GNFS.ZS,South Asia,2019,21.434452889977
+imports,NE.IMP.GNFS.ZS,South Asia,2020,18.9934790004019
+imports,NE.IMP.GNFS.ZS,South Asia,2021,23.467298542821
+imports,NE.IMP.GNFS.ZS,South Asia,2022,26.2150835948541
+imports,NE.IMP.GNFS.ZS,South Asia,2023,23.4953036147455
+imports,NE.IMP.GNFS.ZS,South Asia,2024,23.2348822989562
+imports,NE.IMP.GNFS.ZS,South Asia,2025,23.4649237331428
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2010,26.5462066224086
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2011,27.7745218056386
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2012,27.9720582204517
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2013,27.5357618005673
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2014,26.2594272965561
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2015,25.5740453319428
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2016,25.0384477060726
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2017,25.11420384639
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2018,25.3731102811918
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2019,21.7749668643547
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2020,20.1387281538603
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2021,22.3005406575456
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2022,24.7721178029456
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2023,26.3316036253474
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2024,28.6331255603768
+imports,NE.IMP.GNFS.ZS,Sub-Saharan Africa,2025,27.8779985168193
+life,SP.DYN.LE00.IN,East Asia & Pacific,2010,74.6299790050688
+life,SP.DYN.LE00.IN,East Asia & Pacific,2011,74.8252830592191
+life,SP.DYN.LE00.IN,East Asia & Pacific,2012,75.1059726864745
+life,SP.DYN.LE00.IN,East Asia & Pacific,2013,75.3347729864005
+life,SP.DYN.LE00.IN,East Asia & Pacific,2014,75.5644270391791
+life,SP.DYN.LE00.IN,East Asia & Pacific,2015,75.7926010192991
+life,SP.DYN.LE00.IN,East Asia & Pacific,2016,75.9870166732102
+life,SP.DYN.LE00.IN,East Asia & Pacific,2017,76.0789923585537
+life,SP.DYN.LE00.IN,East Asia & Pacific,2018,76.3914229383171
+life,SP.DYN.LE00.IN,East Asia & Pacific,2019,76.5862412994962
+life,SP.DYN.LE00.IN,East Asia & Pacific,2020,76.5433946923267
+life,SP.DYN.LE00.IN,East Asia & Pacific,2021,76.152941315904
+life,SP.DYN.LE00.IN,East Asia & Pacific,2022,76.6767167147452
+life,SP.DYN.LE00.IN,East Asia & Pacific,2023,76.6572021082574
+life,SP.DYN.LE00.IN,East Asia & Pacific,2024,76.7378937238628
+life,SP.DYN.LE00.IN,Europe & Central Asia,2010,75.9953558296811
+life,SP.DYN.LE00.IN,Europe & Central Asia,2011,76.4793686032862
+life,SP.DYN.LE00.IN,Europe & Central Asia,2012,76.6804966624793
+life,SP.DYN.LE00.IN,Europe & Central Asia,2013,77.0324350526049
+life,SP.DYN.LE00.IN,Europe & Central Asia,2014,77.3535744682317
+life,SP.DYN.LE00.IN,Europe & Central Asia,2015,77.3309344089138
+life,SP.DYN.LE00.IN,Europe & Central Asia,2016,77.6812778388278
+life,SP.DYN.LE00.IN,Europe & Central Asia,2017,77.8990078299354
+life,SP.DYN.LE00.IN,Europe & Central Asia,2018,78.030262884925
+life,SP.DYN.LE00.IN,Europe & Central Asia,2019,78.3038616280055
+life,SP.DYN.LE00.IN,Europe & Central Asia,2020,77.1754769112247
+life,SP.DYN.LE00.IN,Europe & Central Asia,2021,76.7286208536036
+life,SP.DYN.LE00.IN,Europe & Central Asia,2022,77.8345651348625
+life,SP.DYN.LE00.IN,Europe & Central Asia,2023,78.3912342010497
+life,SP.DYN.LE00.IN,Europe & Central Asia,2024,78.5976161914947
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2010,73.4093227755616
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2011,73.9248923022491
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2012,74.1643943654901
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2013,74.3809772735109
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2014,74.5608348669826
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2015,74.7432221893097
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2016,74.6774848833781
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2017,74.8318087892113
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2018,75.052717198381
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2019,75.2042598654921
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2020,73.1889367787058
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2021,71.8141764640132
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2022,74.6472096226697
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2023,75.6435273357906
+life,SP.DYN.LE00.IN,Latin America & Caribbean,2024,75.8179100020065
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2010,69.2105446964534
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2011,69.3940300698411
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2012,69.4551250054337
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2013,69.7083402537461
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2014,69.9897867130321
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2015,70.1510409297575
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2016,70.4288635225293
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2017,70.7096592741194
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2018,70.9403213532696
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2019,71.2438695042576
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2020,69.9110789555644
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2021,69.7113193479505
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2022,71.6917293154863
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2023,72.0838364704564
+life,SP.DYN.LE00.IN,"Middle East, North Africa, Afghanistan & Pakistan",2024,72.3150125047629
+life,SP.DYN.LE00.IN,North America,2010,78.8169547045614
+life,SP.DYN.LE00.IN,North America,2011,78.9234323511493
+life,SP.DYN.LE00.IN,North America,2012,79.0322253270364
+life,SP.DYN.LE00.IN,North America,2013,79.0411295925554
+life,SP.DYN.LE00.IN,North America,2014,79.135655352291
+life,SP.DYN.LE00.IN,North America,2015,79.0036254654542
+life,SP.DYN.LE00.IN,North America,2016,78.8800103845064
+life,SP.DYN.LE00.IN,North America,2017,78.868288279967
+life,SP.DYN.LE00.IN,North America,2018,78.960276789842
+life,SP.DYN.LE00.IN,North America,2019,79.1328897249464
+life,SP.DYN.LE00.IN,North America,2020,77.4492825889982
+life,SP.DYN.LE00.IN,North America,2021,76.8590190564362
+life,SP.DYN.LE00.IN,North America,2022,77.817206254568
+life,SP.DYN.LE00.IN,North America,2023,78.7304513464606
+life,SP.DYN.LE00.IN,North America,2024,79.2390403034254
+life,SP.DYN.LE00.IN,South Asia,2010,67.3525068406787
+life,SP.DYN.LE00.IN,South Asia,2011,67.8108394834024
+life,SP.DYN.LE00.IN,South Asia,2012,68.2629615309516
+life,SP.DYN.LE00.IN,South Asia,2013,68.6853288301062
+life,SP.DYN.LE00.IN,South Asia,2014,69.1208563538772
+life,SP.DYN.LE00.IN,South Asia,2015,69.5110334122263
+life,SP.DYN.LE00.IN,South Asia,2016,69.9184707063298
+life,SP.DYN.LE00.IN,South Asia,2017,70.2904723380061
+life,SP.DYN.LE00.IN,South Asia,2018,70.6523573971364
+life,SP.DYN.LE00.IN,South Asia,2019,70.9975623145981
+life,SP.DYN.LE00.IN,South Asia,2020,70.3622206982499
+life,SP.DYN.LE00.IN,South Asia,2021,67.8215299767513
+life,SP.DYN.LE00.IN,South Asia,2022,72.0115731308447
+life,SP.DYN.LE00.IN,South Asia,2023,72.3247648783903
+life,SP.DYN.LE00.IN,South Asia,2024,72.5599614464264
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2010,57.107097844285
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2011,57.4734640185534
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2012,58.2283469511484
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2013,58.7182244214244
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2014,58.985759679416
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2015,59.3988936826923
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2016,59.8122443592399
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2017,60.1584852136877
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2018,60.7668941967258
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2019,61.129417043288
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2020,61.1676740309985
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2021,60.7030048050854
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2022,61.8569116778883
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2023,62.6027406477464
+life,SP.DYN.LE00.IN,Sub-Saharan Africa,2024,62.8036817702073
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2010,6.22970888846553
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2011,6.65349045203249
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2012,6.71008884004265
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2013,6.46606849218247
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2014,6.45793122298381
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2015,6.44100318577422
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2016,6.51230921566153
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2017,6.47098093452567
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2018,6.48194468217179
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2019,6.65304721759853
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2020,6.96807387960859
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2021,6.84375302983575
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2022,7.02914931598654
+health,SH.XPD.CHEX.GD.ZS,East Asia & Pacific,2023,6.82039236022489
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2010,9.15948655084632
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2011,8.99552810622043
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2012,9.01710859084387
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2013,9.06395145684957
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2014,9.17209945563749
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2015,9.25808589676473
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2016,9.29785092615155
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2017,9.2120235707664
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2018,9.23422287021078
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2019,9.31360378499354
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2020,10.4824373522423
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2021,10.379372171451
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2022,9.70943230869969
+health,SH.XPD.CHEX.GD.ZS,Europe & Central Asia,2023,9.58496768550451
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2010,7.22061007734516
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2011,7.14020410908634
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2012,7.13984183680075
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2013,7.30104489931839
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2014,7.44853818512409
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2015,7.80287932501018
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2016,7.87340800749019
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2017,8.05344889898208
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2018,7.81495657647715
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2019,7.86565022585942
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2020,8.3631615717366
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2021,8.30098015765331
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2022,7.95435978189847
+health,SH.XPD.CHEX.GD.ZS,Latin America & Caribbean,2023,7.94355058922187
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2010,4.43365326155633
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2011,4.33294697262648
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2012,4.37945511930419
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2013,4.469963571969
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2014,4.86419475945692
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2015,5.39206167782879
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2016,5.5934973747322
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2017,5.53176778499619
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2018,5.15567727107654
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2019,5.1896210992533
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2020,5.76977826855952
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2021,5.43385814903023
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2022,4.95650258720541
+health,SH.XPD.CHEX.GD.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2023,5.34256816818964
+health,SH.XPD.CHEX.GD.ZS,North America,2010,15.6638213345065
+health,SH.XPD.CHEX.GD.ZS,North America,2011,15.5487089109491
+health,SH.XPD.CHEX.GD.ZS,North America,2012,15.5556406990563
+health,SH.XPD.CHEX.GD.ZS,North America,2013,15.4083038846989
+health,SH.XPD.CHEX.GD.ZS,North America,2014,15.5964861391688
+health,SH.XPD.CHEX.GD.ZS,North America,2015,15.9595254847956
+health,SH.XPD.CHEX.GD.ZS,North America,2016,16.2685174509822
+health,SH.XPD.CHEX.GD.ZS,North America,2017,16.1950285381512
+health,SH.XPD.CHEX.GD.ZS,North America,2018,16.0821757314554
+health,SH.XPD.CHEX.GD.ZS,North America,2019,16.1332157315076
+health,SH.XPD.CHEX.GD.ZS,North America,2020,18.1206786891021
+health,SH.XPD.CHEX.GD.ZS,North America,2021,16.9616295072443
+health,SH.XPD.CHEX.GD.ZS,North America,2022,16.1044862524444
+health,SH.XPD.CHEX.GD.ZS,North America,2023,16.2910204736392
+health,SH.XPD.CHEX.GD.ZS,South Asia,2010,3.30017600573324
+health,SH.XPD.CHEX.GD.ZS,South Asia,2011,3.22083950063436
+health,SH.XPD.CHEX.GD.ZS,South Asia,2012,3.28505446675086
+health,SH.XPD.CHEX.GD.ZS,South Asia,2013,3.65987146283701
+health,SH.XPD.CHEX.GD.ZS,South Asia,2014,3.53515216736329
+health,SH.XPD.CHEX.GD.ZS,South Asia,2015,3.51918654796032
+health,SH.XPD.CHEX.GD.ZS,South Asia,2016,3.42611411149628
+health,SH.XPD.CHEX.GD.ZS,South Asia,2017,2.92047698854916
+health,SH.XPD.CHEX.GD.ZS,South Asia,2018,2.85201740632584
+health,SH.XPD.CHEX.GD.ZS,South Asia,2019,2.9092236338682
+health,SH.XPD.CHEX.GD.ZS,South Asia,2020,3.25937586469263
+health,SH.XPD.CHEX.GD.ZS,South Asia,2021,3.30046062385627
+health,SH.XPD.CHEX.GD.ZS,South Asia,2022,3.30654430355157
+health,SH.XPD.CHEX.GD.ZS,South Asia,2023,3.25977663546509
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2010,5.16437485564725
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2011,5.08859144094539
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2012,4.91963229133089
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2013,4.90167601754793
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2014,4.69994632400439
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2015,4.92337499505911
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2016,4.9977588086862
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2017,4.97525397500782
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2018,4.66981464111871
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2019,4.49310767821026
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2020,4.86793728071123
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2021,5.07436814274861
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2022,4.91756933551018
+health,SH.XPD.CHEX.GD.ZS,Sub-Saharan Africa,2023,4.91966846383615
+internet,IT.NET.USER.ZS,East Asia & Pacific,2010,34.2
+internet,IT.NET.USER.ZS,East Asia & Pacific,2011,37.3
+internet,IT.NET.USER.ZS,East Asia & Pacific,2012,40.4
+internet,IT.NET.USER.ZS,East Asia & Pacific,2013,43.2
+internet,IT.NET.USER.ZS,East Asia & Pacific,2014,45.5
+internet,IT.NET.USER.ZS,East Asia & Pacific,2015,48.3
+internet,IT.NET.USER.ZS,East Asia & Pacific,2016,53.9
+internet,IT.NET.USER.ZS,East Asia & Pacific,2017,57.8
+internet,IT.NET.USER.ZS,East Asia & Pacific,2018,62.5
+internet,IT.NET.USER.ZS,East Asia & Pacific,2019,67.1
+internet,IT.NET.USER.ZS,East Asia & Pacific,2020,73.9
+internet,IT.NET.USER.ZS,East Asia & Pacific,2021,78.8
+internet,IT.NET.USER.ZS,East Asia & Pacific,2022,82.4
+internet,IT.NET.USER.ZS,East Asia & Pacific,2023,84.9
+internet,IT.NET.USER.ZS,East Asia & Pacific,2024,86.6
+internet,IT.NET.USER.ZS,East Asia & Pacific,2025,88.4
+internet,IT.NET.USER.ZS,Europe & Central Asia,2010,57
+internet,IT.NET.USER.ZS,Europe & Central Asia,2011,60.2
+internet,IT.NET.USER.ZS,Europe & Central Asia,2012,63.8
+internet,IT.NET.USER.ZS,Europe & Central Asia,2013,66.1
+internet,IT.NET.USER.ZS,Europe & Central Asia,2014,68.9
+internet,IT.NET.USER.ZS,Europe & Central Asia,2015,69.9
+internet,IT.NET.USER.ZS,Europe & Central Asia,2016,72.3
+internet,IT.NET.USER.ZS,Europe & Central Asia,2017,74.5
+internet,IT.NET.USER.ZS,Europe & Central Asia,2018,78.1
+internet,IT.NET.USER.ZS,Europe & Central Asia,2019,80.3
+internet,IT.NET.USER.ZS,Europe & Central Asia,2020,83.4
+internet,IT.NET.USER.ZS,Europe & Central Asia,2021,86.3
+internet,IT.NET.USER.ZS,Europe & Central Asia,2022,87.9
+internet,IT.NET.USER.ZS,Europe & Central Asia,2023,89.6
+internet,IT.NET.USER.ZS,Europe & Central Asia,2024,90.9
+internet,IT.NET.USER.ZS,Europe & Central Asia,2025,92.4
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2010,34.6
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2011,39.3
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2012,43
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2013,46.1
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2014,48.7
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2015,54.4
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2016,57.5
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2017,60.2
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2018,63.5
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2019,67.8
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2020,73.8
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2021,75.8
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2022,77.1
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2023,80
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2024,81.7
+internet,IT.NET.USER.ZS,Latin America & Caribbean,2025,83.7
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2010,18.3
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2011,20.1
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2012,22.4
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2013,25.2
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2014,28.7
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2015,31.8
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2016,35
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2017,39.7
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2018,42.3
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2019,46
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2020,50.6
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2021,54.2
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2022,57.8
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2023,59.5
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2024,61.5
+internet,IT.NET.USER.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2025,63.7
+internet,IT.NET.USER.ZS,North America,2010,72.5
+internet,IT.NET.USER.ZS,North America,2011,71
+internet,IT.NET.USER.ZS,North America,2012,75.5
+internet,IT.NET.USER.ZS,North America,2013,72.8
+internet,IT.NET.USER.ZS,North America,2014,74.4
+internet,IT.NET.USER.ZS,North America,2015,76.1
+internet,IT.NET.USER.ZS,North America,2016,86.1
+internet,IT.NET.USER.ZS,North America,2017,87.8
+internet,IT.NET.USER.ZS,North America,2018,89.1
+internet,IT.NET.USER.ZS,North America,2019,89.7
+internet,IT.NET.USER.ZS,North America,2020,90.5
+internet,IT.NET.USER.ZS,North America,2021,91.5
+internet,IT.NET.USER.ZS,North America,2022,92.6
+internet,IT.NET.USER.ZS,North America,2023,93.3
+internet,IT.NET.USER.ZS,North America,2024,94.4
+internet,IT.NET.USER.ZS,North America,2025,95.6
+internet,IT.NET.USER.ZS,South Asia,2010,7.1
+internet,IT.NET.USER.ZS,South Asia,2011,9.4
+internet,IT.NET.USER.ZS,South Asia,2012,10.4
+internet,IT.NET.USER.ZS,South Asia,2013,11.7
+internet,IT.NET.USER.ZS,South Asia,2014,13
+internet,IT.NET.USER.ZS,South Asia,2015,14.7
+internet,IT.NET.USER.ZS,South Asia,2016,16.7
+internet,IT.NET.USER.ZS,South Asia,2017,18.8
+internet,IT.NET.USER.ZS,South Asia,2018,20.9
+internet,IT.NET.USER.ZS,South Asia,2019,29.7
+internet,IT.NET.USER.ZS,South Asia,2020,42.5
+internet,IT.NET.USER.ZS,South Asia,2021,48
+internet,IT.NET.USER.ZS,South Asia,2022,54.2
+internet,IT.NET.USER.ZS,South Asia,2023,58.3
+internet,IT.NET.USER.ZS,South Asia,2024,62.8
+internet,IT.NET.USER.ZS,South Asia,2025,67.8
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2010,6
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2011,7.5
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2012,9.2
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2013,11.2
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2014,13.4
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2015,16.2
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2016,18.3
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2017,20
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2018,22
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2019,24.4
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2020,26.7
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2021,29
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2022,31.1
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2023,32.3
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2024,33.6
+internet,IT.NET.USER.ZS,Sub-Saharan Africa,2025,35.7
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2010,95.5468324754052
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2011,96.0189473952986
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2012,96.2092457835614
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2013,96.4756466990083
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2014,96.6375595761929
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2015,96.9500599621312
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2016,97.0343965831866
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2017,97.6915359289014
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2018,97.66096406877
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2019,97.8635835308099
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2020,97.7976042617313
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2021,98.1534049450822
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2022,98.2159746947416
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2023,98.4044624957692
+electricity,EG.ELC.ACCS.ZS,East Asia & Pacific,2024,98.5597948238034
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2010,99.6654425122864
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2011,99.6639027642905
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2012,99.8281916226235
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2013,99.8495212049653
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2014,99.8761369699365
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2015,99.1677793396088
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2016,99.8289900286233
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2017,99.96414862519
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2018,99.9707746763569
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2019,99.9534522262568
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2020,99.9760273251971
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2021,99.9881930522021
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2022,99.997731634024
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2023,100
+electricity,EG.ELC.ACCS.ZS,Europe & Central Asia,2024,99.998857471373
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2010,95.878387553278
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2011,96.1841031200508
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2012,96.569234553016
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2013,96.8646822286805
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2014,97.0540254170861
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2015,97.2847276074314
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2016,97.4783821342287
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2017,97.7105992174177
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2018,97.756715207991
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2019,97.9982113870485
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2020,98.1472760748436
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2021,98.2756306140479
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2022,98.5788786246178
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2023,98.4226177308055
+electricity,EG.ELC.ACCS.ZS,Latin America & Caribbean,2024,98.0459111591331
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2010,90.5608198614909
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2011,90.7761559347102
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2012,91.8541213665318
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2013,93.1479690416445
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2014,94.0320956677215
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2015,93.4360655461117
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2016,95.158764819742
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2017,96.0012431691978
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2018,94.9706861712286
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2019,96.0087072984601
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2020,96.2621204422818
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2021,96.4166690553693
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2022,95.8637945014964
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2023,96.4226367435274
+electricity,EG.ELC.ACCS.ZS,"Middle East, North Africa, Afghanistan & Pakistan",2024,96.7736884722287
+electricity,EG.ELC.ACCS.ZS,North America,2010,100
+electricity,EG.ELC.ACCS.ZS,North America,2011,100
+electricity,EG.ELC.ACCS.ZS,North America,2012,100
+electricity,EG.ELC.ACCS.ZS,North America,2013,100
+electricity,EG.ELC.ACCS.ZS,North America,2014,100
+electricity,EG.ELC.ACCS.ZS,North America,2015,100
+electricity,EG.ELC.ACCS.ZS,North America,2016,100
+electricity,EG.ELC.ACCS.ZS,North America,2017,100
+electricity,EG.ELC.ACCS.ZS,North America,2018,100
+electricity,EG.ELC.ACCS.ZS,North America,2019,100
+electricity,EG.ELC.ACCS.ZS,North America,2020,100
+electricity,EG.ELC.ACCS.ZS,North America,2021,100
+electricity,EG.ELC.ACCS.ZS,North America,2022,100
+electricity,EG.ELC.ACCS.ZS,North America,2023,100
+electricity,EG.ELC.ACCS.ZS,North America,2024,100
+electricity,EG.ELC.ACCS.ZS,South Asia,2010,74.0765736340237
+electricity,EG.ELC.ACCS.ZS,South Asia,2011,77.3091651585732
+electricity,EG.ELC.ACCS.ZS,South Asia,2012,78.4195444509049
+electricity,EG.ELC.ACCS.ZS,South Asia,2013,80.847453203069
+electricity,EG.ELC.ACCS.ZS,South Asia,2014,82.8480224291431
+electricity,EG.ELC.ACCS.ZS,South Asia,2015,86.5327784624672
+electricity,EG.ELC.ACCS.ZS,South Asia,2016,88.3184480403398
+electricity,EG.ELC.ACCS.ZS,South Asia,2017,91.3983728307397
+electricity,EG.ELC.ACCS.ZS,South Asia,2018,94.8192024055978
+electricity,EG.ELC.ACCS.ZS,South Asia,2019,95.4698953988653
+electricity,EG.ELC.ACCS.ZS,South Asia,2020,96.4013617397441
+electricity,EG.ELC.ACCS.ZS,South Asia,2021,99.3693129133951
+electricity,EG.ELC.ACCS.ZS,South Asia,2022,99.0895114731934
+electricity,EG.ELC.ACCS.ZS,South Asia,2023,99.4087889697405
+electricity,EG.ELC.ACCS.ZS,South Asia,2024,99.8246424902051
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2010,33.3364008805919
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2011,35.8991006065751
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2012,36.7751781158828
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2013,38.0305164719493
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2014,38.3505383635735
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2015,39.1964738206413
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2016,43.8283095558868
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2017,43.7599451875648
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2018,46.4140889472825
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2019,47.1934897675941
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2020,48.5408462612868
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2021,50.6526785971142
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2022,51.5078310982515
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2023,53.2507689805499
+electricity,EG.ELC.ACCS.ZS,Sub-Saharan Africa,2024,55.1103542559
