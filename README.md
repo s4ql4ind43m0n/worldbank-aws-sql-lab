@@ -199,6 +199,18 @@ extension/ table definitions for the next phase (not deployed)
 
 ## Roadmap
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/status-dark.svg">
+  <img src="docs/assets/status-light.svg" width="100%" alt="Built and pending work">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/plan-dark.svg">
+  <img src="docs/assets/plan-light.svg" width="100%" alt="Six implementation steps for trade, health and digital access, not started">
+</picture>
+
+Target tables and indicator codes: [build plan](docs/BUILD_SPEC.md).
+
 - [x] Source database and Python ingestion
 - [x] SSIS ETL into the warehouse
 - [x] Dashboard, DAX measures and case studies

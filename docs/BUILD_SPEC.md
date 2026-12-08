@@ -2,6 +2,23 @@
 
 Status: **planned**. The business report already charts these indicators from the World Bank API; they are not yet in the warehouse or on Report Server.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
+  <img src="assets/status-light.svg" width="100%" alt="Built and pending work">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/plan-dark.svg">
+  <img src="assets/plan-light.svg" width="100%" alt="Six implementation steps, not started">
+</picture>
+
+## Target model
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/target-model-dark.svg">
+  <img src="assets/target-model-light.svg" width="100%" alt="Existing and planned warehouse tables">
+</picture>
+
 ## Indicators
 | Fact table | Indicator codes |
 |---|---|
