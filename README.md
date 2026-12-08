@@ -44,7 +44,7 @@ flowchart LR
 - [What happened](docs/WHAT_HAPPENED.md): changes, problems and workarounds.
 - [Connection strings](docs/CONNECTION_STRINGS.md).
 - [SSIS ETL](docs/SSIS.md): design, results and evidence.
-- [Reporting](docs/REPORTING.md): web report on the warehouse and installed BI tools.
+- [Reporting](docs/REPORTING.md): dashboard, measures, five case studies and installed BI tools.
 - `ssis/`: ETL package builder and run script.
 - `sql/`, `scripts/`, `src/`: everything that is run on the server.
 
