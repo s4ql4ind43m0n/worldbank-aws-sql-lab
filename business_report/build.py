@@ -114,8 +114,8 @@ def notes(shows, matters, care):
 pages = []
 
 
-def page(section, headline, main, side=None, simulated=False):
-    pages.append((section, headline, main, side, simulated))
+def page(section, headline, main, side=None):
+    pages.append((section, headline, main, side))
 
 
 # ---------------- figures
@@ -269,18 +269,17 @@ footer{{position:absolute;left:56px;right:56px;bottom:16px;display:flex;justify-
 .find{{padding-left:24px;font-size:22px;line-height:1.45;color:{NAVY}}}.find li{{margin-bottom:22px;padding-left:8px}}
 table{{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px}}th{{text-align:left;color:#64748b;font-size:13px;text-transform:uppercase;border-bottom:2px solid {NAVY};padding:8px}}td{{padding:7px 8px;border-bottom:1px solid #e2e8f0;color:{NAVY}}}
 .two{{display:flex;gap:12px}}.flow{{display:flex;gap:10px;margin:10px 0 36px}}.flow div{{flex:1;border-top:6px solid {TEAL};background:#f1f5f9;border-radius:10px;padding:18px 12px;min-height:130px}}.flow b{{display:block;color:{NAVY};font-size:17px;margin-bottom:10px}}.flow span{{font-size:14px;color:#475569}}
-.sim{{position:absolute;right:56px;top:46px;background:#fef3c7;color:#92400e;border:2px solid {GOLD};border-radius:30px;padding:10px 24px;font-weight:800;letter-spacing:1px}}
 .cover{{background:linear-gradient(135deg,{NAVY} 0%,#123a6b 60%,#0f766e 100%);color:#fff;padding:120px 110px}}.cover small{{color:#5eead4;letter-spacing:4px;font-weight:700;font-size:18px}}.cover h1{{font-size:78px;line-height:1.1;margin:30px 0}}.cover p{{font-size:26px;color:#cbd5e1;max-width:900px;line-height:1.5}}.cover .by{{position:absolute;bottom:90px;font-size:21px}}"""
 
 
 def render(i, p):
-    section, headline, main, side, sim = p
+    section, headline, main, side = p
     if section == "cover":
         return ('<div class="p cover"><small>BUSINESS INTELLIGENCE REPORT</small><h1>The world economy<br>in numbers, 2010 to 2024</h1>'
                 '<p>GDP, population and income across 217 countries and territories, with a country focus on Pakistan, trade, health and digital access.</p>'
                 '<div class="by">Built by <b>Syed Saqlain Raza Shah Bukhari</b><br>December 2026 · Source: World Bank Open Data (CC BY 4.0)</div></div>')
     source = "Source: World Bank Open Data (CC BY 4.0)" + ("" if section in ("Trade", "Health", "Digital and energy access") else ", money in current US$")
-    return (f'<div class="p"><header><small>{esc(section)}</small><h1>{esc(headline)}</h1></header>' + ('<div class="sim">SIMULATED DATA</div>' if sim else "")
+    return (f'<div class="p"><header><small>{esc(section)}</small><h1>{esc(headline)}</h1></header>'
             + f"<main>{main}</main><aside>{side}</aside><footer><span>{source}</span><span>{i} / {len(pages)}</span></footer></div>")
 
 
