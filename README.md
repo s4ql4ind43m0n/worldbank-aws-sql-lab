@@ -15,6 +15,8 @@ GDP and population data from the **World Bank Open Data API** lands in a **SQL S
 
 **Stage:** lab demonstration, built and run on 8 December 2026 in `ap-southeast-2`. Not a production system. The reports run on the SQL server itself and are not publicly reachable.
 
+**Whole project in one file:** [World_Bank_Project_Complete.pdf](docs/World_Bank_Project_Complete.pdf) (36 pages).
+
 ## Contents
 - [Reports](#reports)
 - [Case studies](#case-studies)
