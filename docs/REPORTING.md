@@ -79,7 +79,7 @@ Invoke-RestMethod http://localhost/Reports/api/v2.0/CatalogItems -Method Post -B
 ```
 
 ![Dashboard page 2 in the portal](evidence/powerbi-measures-page.png)
-![Dashboard page 1 filtered to one country](evidence/powerbi-dashboard.png)
+![Dashboard page 1 filtered to Albania](evidence/powerbi-dashboard.png)
 
 ## WorldBank Indicators report
 - `http://localhost/Reports/report/WorldBank%20Indicators`
